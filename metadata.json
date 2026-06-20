@@ -1,0 +1,6 @@
+{
+  "name": "Hyper Studio",
+  "description": "An advanced offline-first mobile IDE and simulated local APK compiler for developers featuring a local Python runtime, web live preview, and fully integrated Gemini AI coding assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
